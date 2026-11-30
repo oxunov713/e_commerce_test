@@ -1,16 +1,24 @@
-# e_commerce_test
+# E-commerce UI test
 
-A new Flutter project.
+A small shop UI built as a test project: three screens, BLoC for state, custom page transitions.
 
-## Getting Started
+- **Splash** screen that leads into the app
+- **Home** with the product list
+- **Product detail** opened with a custom page transition
 
-This project is a starting point for a Flutter application.
+There's no backend. Products come from local fake data, since the point was the UI and state handling.
 
-A few resources to get you started if this is your first Flutter project:
+```
+lib/
+  pages/    splash, home, product detail
+  bloc/     product state
+  model/    product model
+  data/     fake products
+  styles/   colours and text styles
+  tools/    helpers
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
